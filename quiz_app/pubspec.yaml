@@ -1,0 +1,35 @@
+name: quiz_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  provider: ^6.0.5
+  cupertino_icons: ^1.0.8
+
+  # ✅ Add for local storage
+  shared_preferences: ^2.2.3
+
+  # ✅ Optional extras you may find useful
+  http: ^1.2.1                       # For API calls
+  fluttertoast: ^8.2.4              # For toast messages
+  connectivity_plus: ^6.0.1         # For checking internet connection
+  path_provider: ^2.1.2             # For accessing local file paths
+  intl: ^0.18.1                      # For date/time formatting
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
